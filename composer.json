@@ -1,6 +1,7 @@
 {
 	"name": "criq/heimat",
 	"description": "geo stat utility",
+	"version": "8.20260818.1",
 	"type": "library",
 	"autoload": {
 		"psr-4": {
@@ -8,7 +9,8 @@
 		}
 	},
 	"require": {
-		"criq/fono": "^4",
-		"criq/katu": "^4.20240130.1"
+		"php": ">=8.4",
+		"criq/fono": "^8",
+		"criq/katu": "^8"
 	}
 }
